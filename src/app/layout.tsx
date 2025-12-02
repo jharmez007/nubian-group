@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Met Global",
-  description: "Clearing and Forwarding of Freight",
+  title: "Nubian Development Limited",
+  description: "Real Estate Development Company in Nigeria",
 };
 
 export default function RootLayout({ children }) {
