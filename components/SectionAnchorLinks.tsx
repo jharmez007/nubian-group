@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 
-const sections = ["Mission", "Beginning", "Founder", "People", "Values"];
+const sections = ["Mission", "Beginning", "Founder", "Values"];
 
 const SectionAnchorLinks = () => {
   const [activeSection, setActiveSection] = useState<string>("Dummy");

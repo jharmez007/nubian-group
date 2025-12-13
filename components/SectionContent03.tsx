@@ -30,29 +30,33 @@ const SectionContent03 = () => {
           <div className="flex flex-col justify-center items-start w-full md:w-1/2 min-h-[250px] md:min-h-[350px] p-5 md:px-[35px] md:py-[25px]">
             <div className="max-w-[590px] relative">
               <p className="text-[12px] md:text-[14px] font-medium tracking-[3px] uppercase text-[var(--common-green)] mb-2 md:mb-3">
-                Expertise
+                Our Expertise
               </p>
               <h2 className="text-white tracking-[-0.5px] mb-4 md:mb-5 text-3xl md:text-4xl font-bold">
-                Freight Forwarding Without Borders
+                Engineering Designs Built for Nigeria’s Infrastructure
               </h2>
               <p className="text-white/60 text-sm md:text-base md:max-w-[450px]">
-                At MET Connect and Sons Nigeria Limited, we don’t just move cargo we connect 
-                businesses to the world. From a single container to complex, multi-route 
-                shipments, our freight forwarding team plans, coordinates, and delivers 
-                with precision. Every route is optimized, every detail handled, so your 
-                goods always arrive where they need to be on time, every time.
+                At Nubian Development Limited, we provide comprehensive civil
+                engineering design solutions tailored to Nigeria’s unique environmental,
+                regulatory, and infrastructural demands. From structural and civil layouts
+                to detailed engineering drawings, we deliver designs that prioritize safety,
+                durability, and long-term value.
+                <br />
+                <br />
+                Every project is approached with technical precision, compliance with Nigerian
+                standards, and a deep understanding of local construction realities.
               </p>
 
               <div className="flex mt-6 md:mt-[45px] mb-6 md:mb-[35px]">
                 <div className="w-full md:pr-[25px]">
                   <h5 className="text-[var(--common-green)] text-3xl md:text-[48px] font-normal leading-[1.3] mb-1">
-                    1035+
+                    100+
                   </h5>
                   <h6 className="uppercase text-[12px] md:text-[14px] font-normal tracking-[2px] text-white/60 leading-5 mb-5">
-                    Shipments Delivered
+                    Engineering Projects Delivered
                   </h6>
                   <p className="text-white/60 text-sm md:text-base md:max-w-[220px]">
-                    A track record built on trust and results
+                    Across public and private sector developments nationwide
                   </p>
                 </div>
               </div>
@@ -81,19 +85,20 @@ const SectionContent03 = () => {
           <div className="flex flex-col justify-center items-start w-full md:w-1/2 min-h-[250px] md:min-h-[350px] p-5 md:px-[35px] md:py-[25px]">
             <div className="max-w-[590px] relative">
               <p className="text-[12px] md:text-[14px] font-medium tracking-[3px] uppercase text-[var(--common-green)] mb-2 md:mb-3">
-                EXPERTISE
+                Engineering Network
               </p>
               <h2 className="text-white tracking-[-0.5px] mb-4 md:mb-5 text-3xl md:text-4xl font-bold">
-                A Network That Moves With You
+                From Concept to Construction Support
               </h2>
               <p className="text-white/60 text-sm md:text-base">
-                Freight forwarding is more than transport, it’s about building connections. 
-                With MET Connect and Sons Nigeria Limited, you gain access to a trusted global 
-                network across air, sea, and land. <br />
+                Our civil engineering services extend beyond design. We collaborate with
+                developers, contractors, and government agencies across Nigeria to ensure
+                seamless project execution from conception through construction.
                 <br />
-                Whether you’re scaling into new markets 
-                or keeping supply chains steady, we make distance disappear and delivery 
-                dependable.
+                <br />
+                By combining sound engineering principles with practical site knowledge,
+                we help clients reduce risks, control costs, and deliver infrastructure
+                projects that stand the test of time.
               </p>
             </div>
           </div>

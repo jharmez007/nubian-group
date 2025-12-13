@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
-import img3 from "../public/img3.jpeg";
-import img4 from "../public/img4.jpeg";
+import img3 from "../public/img3.jpg";
+import img4 from "../public/img4.jpg";
 
 const SectionContent02 = () => {
   return (
@@ -35,25 +35,25 @@ const SectionContent02 = () => {
                 OUR MISSION
               </p>
               <h2 className="text-white tracking-[-0.5px] mb-4 md:mb-5 text-3xl md:text-4xl font-bold">
-                Delivering Seamless Global Freight & Customs Solutions
+                Building With Precision, Innovation & Unmatched Quality
               </h2>
               <p className="text-white/60 text-sm md:text-base md:max-w-[450px]">
-                At MET Connect and Sons Nigeria Limited, our mission is to simplify international trade for our clients. 
-                We provide end-to-end freight forwarding, efficient customs clearance, and tailored export services. 
-                Every shipment is handled with precision, compliance, and reliability — ensuring your cargo reaches its destination without delays.
+                At Nubian Development Limited, we are committed to delivering excellence in construction and engineering, 
+                exceeding client expectations through innovative solutions, quality workmanship,
+                 and unwavering professionalism.
               </p>
 
               <div className="flex flex-col md:flex-row mt-6 md:mt-[45px] mb-6 md:mb-[35px] gap-6 md:gap-0">
                 <div className="w-full md:w-1/2 md:pr-[25px]">
                   <h5 className="text-[var(--common-green)] text-3xl md:text-[48px] font-normal leading-[1.3]">
-                    2019
+                    2015
                   </h5>
                   <h6 className="uppercase text-[12px] md:text-[14px] font-normal tracking-[2px] text-white/60 leading-5 mb-3">
                     YEAR FOUNDED
                   </h6>
                   <p className="text-white/60 text-sm md:text-base md:max-w-[180px]">
-                    With the vision of making freight forwarding and clearance 
-                    simpler, faster, and more reliable for businesses of all sizes.
+                    Founded with a vision to be a leading and respected construction and engineering company in Nigeria, synonymous with excellence, innovation, 
+                    and customer satisfaction, while contributing to the country's socio-economic growth and development.
                   </p>
                 </div>
                 <div className="w-full md:w-1/2 md:pr-[25px]">
@@ -64,9 +64,9 @@ const SectionContent02 = () => {
                     CLIENTS & PARTNERS
                   </h6>
                   <p className="text-white/60 text-sm md:text-base md:max-w-[180px]">
-                    Trusted by importers, exporters, and global partners who 
-                    count on us for efficient cargo movement, compliance, 
-                    and dependable logistics solutions.
+                    Trusted by homeowners, developers, and corporate bodies who rely on us
+                    for durable construction, professional engineering, and end-to-end project 
+                    management solutions.
                   </p>
                 </div>
               </div>
@@ -98,14 +98,17 @@ const SectionContent02 = () => {
                 OUR START
               </p>
               <h2 className="text-white tracking-[-0.5px] mb-4 md:mb-5 text-3xl md:text-4xl font-bold">
-                We are the best in the domain
+                We are leaders in construction excellence
               </h2>
               <p className="text-white/60 text-sm md:text-base">
-                MET Connect and Sons Nigeria Limited began with a clear goal. <br />
+                Nubian Development Limited began with a clear goal. <br />
                 <br />
-                To bridge the gap between businesses and global markets. 
-                From our early days, we’ve focused on putting clients first by offering transparent, reliable, and efficient freight solutions. 
-                Today, we stand as a trusted logistics partner, helping companies expand across borders with confidence.
+                To raise the standard of construction and engineering by delivering work
+                built on integrity, innovation, and technical precision. From our early
+                days, we have focused on delivering quality structures and creating long-lasting
+                value for clients across residential, commercial, and industrial sectors.
+                Today, we stand as a trusted construction partner, building projects that
+                inspire confidence and stand the test of time.
               </p>
             </div>
           </div>

@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import img9 from "../public/img9.jpg";
-import img6 from "../public/img6.jpeg";
+import img6 from "../public/img6.jpg";
 
 const SectionContent04 = () => {
   return (
@@ -33,27 +33,28 @@ const SectionContent04 = () => {
                 Expertise
               </p>
               <h2 className="text-white tracking-[-0.5px] mb-4 md:mb-5 text-3xl md:text-4xl font-bold">
-                Customs Clearance Made Simple
+                 Construction Project Management, Delivered With Precision
               </h2>
               <p className="text-white/60 text-sm md:text-base md:max-w-[450px]">
-                At MET Connect and Sons Nigeria Limited, we turn border formalities into a smooth 
-                step in your supply chain.<br /><br />
-                From handling documentation and duties to ensuring 
-                full compliance with local regulations, our experts make clearance fast, 
-                accurate, and hassle-free. The result? Your shipments keep moving forward 
-                without unnecessary delays.
+                At Nubian Development Limited, we provide structured and
+                professional construction project management services across
+                Nigeria.<br /><br />
+                From pre-construction planning and contractor coordination to
+                budget control and execution oversight, we ensure every phase
+                of your project is delivered efficiently, safely, and in full
+                compliance with local regulations and industry standards.
               </p>
 
               <div className="flex mt-6 md:mt-[45px] mb-6 md:mb-[35px]">
                 <div className="w-full md:pr-[25px]">
                   <h5 className="text-[var(--common-green)] text-3xl md:text-[48px] font-normal leading-[1.3] mb-1">
-                    2000+
+                    150+
                   </h5>
                   <h6 className="uppercase text-[12px] md:text-[14px] font-normal tracking-[2px] text-white/60 leading-5 mb-5">
-                    Clearances Completed
+                    Projects Managed
                   </h6>
-                  <p className="text-white/60 text-sm md:text-base md:max-w-[180px]">
-                    Trusted by importers and exporters worldwide
+                  <p className="text-white/60 text-sm md:text-base md:max-w-[280px]">
+                    Across commercial, industrial, and infrastructure developments
                   </p>
                 </div>
               </div>
@@ -85,16 +86,15 @@ const SectionContent04 = () => {
                 EXPERTISE
               </p>
               <h2 className="text-white tracking-[-0.5px] mb-4 md:mb-5 text-3xl md:text-4xl font-bold">
-                Navigating Borders With Confidence
+                Managing Complexity With Clarity and Control
               </h2>
               <p className="text-white/60 text-sm md:text-base">
-                Every border has its rules — and we know how to navigate them. MET Connect 
-                and Sons Nigeria Limited provides proactive customs clearance solutions designed to 
-                cut through red tape and minimize risk. <br />
-                <br />
-               With our guidance, your business 
-               avoids costly delays and gains the peace of mind that every shipment will 
-               arrive on time and in compliance.
+                Construction projects in Nigeria demand deep local knowledge,
+                strong coordination, and proactive risk management.<br /><br />
+                Our team works closely with consultants, contractors, and
+                regulatory bodies to maintain clear communication, enforce
+                timelines, and control costs — ensuring projects are delivered
+                on schedule and to specification, without unnecessary delays.
               </p>
             </div>
           </div>

@@ -3,6 +3,18 @@ import Image from "next/image";
 
 import img15 from "../public/img15.jpg";
 import img10 from "../public/img10.jpg";
+import img17 from "../public/img17.jpg";
+import img18 from "../public/img18.jpg";
+import img19 from "../public/img19.jpg";
+
+import {
+  Building,
+  Construction,
+  Timer,
+  DraftingCompass,
+  ClipboardList,
+  HardHat,
+} from "lucide-react";
 
 const SectionContent = () => {
   return (
@@ -13,113 +25,217 @@ const SectionContent = () => {
         {/* OUR SERVICE AREAS */}
         <div id="Get-Started" className="max-w-7xl mx-auto mb-16">
           <div className="mb-16 max-w-3xl md:px-6">
-            <p className="text-[12px] md:text-[14px] font-medium tracking-[3px] uppercase text-[var(--common-green)] mb-4 max-sm:text-sm">
+            <p className="text-[12px] md:text-[14px] font-medium tracking-[3px] uppercase text-[#ffd659] mb-4 max-sm:text-sm">
               OUR SERVICE AREAS
             </p>
             <h3 className="text-3xl md:text-6xl font-semibold text-white mt-2">
-              Expert Solutions in Freight Forwarding, Customs Clearance & Export Services
+              Innovative Construction, Engineering Excellence & Project Delivery You Can Trust
             </h3>
             <p className="mt-4 text-white/60 leading-relaxed max-w-lg">
-              With years of industry experience, we provide businesses with end-to-end logistics 
-              support. From managing complex freight forwarding operations to ensuring hassle-free 
-              customs clearance, we deliver reliable solutions that keep your supply chain moving. 
-              Our export services further help businesses expand confidently into global markets.
+              With years of industry experience, we deliver end-to-end construction and engineering solutions that meet the highest standards of quality and safety. 
+              From managing complex building projects to executing civil works with precision, our team ensures seamless project delivery from concept to completion. 
+              Whether residential, commercial, or industrial, we help clients build with confidence through reliable, innovative, and cost-effective services.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-30 mb-20 md:mb-40 md:px-6">
-          {/* Card 1 */}
-          <Link
-            href="/freight-forwarding"
-            className="group bg-white overflow-hidden shadow-md hover:shadow-lg transition-transform duration-300 transform hover:-translate-y-2 flex flex-col min-h-72"
-          >
-            {/* Image area (relative so overlays can be absolute) */}
-            <div className="relative h-70 w-full overflow-hidden">
-              <Image
-                src={img15} 
-                alt="Freight Forwarding"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-
-              {/* Decorative wave SVG (bottom-left) */}
-              <img
-                src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f52794478357_wave_tri_01.svg"
-                alt=""
-                aria-hidden="true"
-                className="w-50 md:w-80 absolute bottom-0 left-0 pointer-events-none z-0 transition-transform duration-300 group-hover:-translate-y-1"
-              />
-            </div>
-
-            {/* Content */}
-            <div className="pt-11 pr-11 pb-12 pl-9 flex flex-col flex-1">
-              <h5 className="text-[27px] font-semibold text-gray-900 mb-6">
-                Freight Forwarding
-              </h5>
-              <p className="text-lg text-gray-400 flex-1">
-                Seamless freight forwarding solutions by air, sea, and land. 
-                We handle planning, routing, and execution to ensure your cargo 
-                arrives safely and on time.
-              </p>
-            </div>
-
-            {/* Green arrow corner (bottom-right) */}
-            <div className="flex justify-end">
-              <div className="bg-emerald-400 py-5 px-7 rounded-tl-2xl transition-all">
+            {/* CARD 1 - Construction Project Management */}
+            <Link
+              href="/construction-project-management"
+              className="group bg-white overflow-hidden shadow-md hover:shadow-lg transition-transform duration-300 transform hover:-translate-y-2 flex flex-col min-h-72"
+            >
+              <div className="relative h-70 w-full overflow-hidden">
+                <Image
+                  src={img15}
+                  alt="Project Management"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
                 <img
-                  src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
-                  alt="Go"
-                  className="w-5 transform transition-transform duration-200 group-hover:translate-x-1"
+                  src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f52794478357_wave_tri_01.svg"
+                  alt=""
+                  aria-hidden="true"
+                  className="w-30 md:w-50 absolute bottom-0 left-0 pointer-events-none z-0 transition-transform duration-300 group-hover:-translate-y-1"
                 />
               </div>
-            </div>
-          </Link>
 
-          {/* Card 2 */}
-          <Link
-            href="/custom-clearance"
-            className="group bg-white overflow-hidden shadow-md hover:shadow-lg transition-transform duration-300 transform hover:-translate-y-2 flex flex-col min-h-72"
-          >
-            {/* Image area */}
-            <div className="relative h-70 w-full overflow-hidden">
-              <Image
-                src={img10}
-                alt="Goods and Equipment Supply"
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
+              <div className="pt-11 pr-11 pb-12 pl-9 flex flex-col flex-1">
+                <h5 className="text-[27px] font-semibold text-gray-900 mb-6">
+                  Construction Project Management
+                </h5>
+                <p className="text-lg text-gray-400 flex-1">
+                  Expert oversight of projects from conception to completion, ensuring timely delivery and cost-effectiveness.
+                </p>
+              </div>
 
-              {/* Decorative wave SVG (top) */}
-              <img
-                src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f554af478358_wave_tri_03.svg"
-                alt=""
-                aria-hidden="true"
-                className="w-90 absolute top-0 right-0 pointer-events-none z-20 transition-transform duration-300 group-hover:-translate-y-1"
-              />
-            </div>
+              <div className="flex justify-end">
+                <div className="bg-[#ffd659] py-5 px-7 rounded-tl-2xl transition-all">
+                  <img
+                    src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
+                    alt="Go"
+                    className="w-5 transform transition-transform duration-200 group-hover:translate-x-1"
+                  />
+                </div>
+              </div>
+            </Link>
 
-            {/* Content */}
-            <div className="pt-11 pr-11 pb-12 pl-9 flex flex-col flex-1">
-              <h5 className="text-[27px] font-semibold text-gray-900 mb-6">
-                Customs Clearance
-              </h5>
-              <p className="text-lg text-gray-400 flex-1">
-                Efficient customs clearance with full compliance. We handle all paperwork 
-                and regulations so your shipments clear borders without delays.
-              </p>
-            </div>
-
-            {/* Green arrow corner (bottom-right) */}
-            <div className="flex justify-end">
-              <div className="bg-emerald-400 py-5 px-7 rounded-tl-2xl transition-all">
+            {/* CARD 2 - Civil Engineering Design */}
+            <Link
+              href="/civil-engineering-design"
+              className="group bg-white overflow-hidden shadow-md hover:shadow-lg transition-transform duration-300 transform hover:-translate-y-2 flex flex-col min-h-72"
+            >
+              <div className="relative h-70 w-full overflow-hidden">
+                <Image
+                  src={img17}
+                  alt="Civil Engineering Design"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
                 <img
-                  src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
-                  alt="Go"
-                  className="w-5 transform transition-transform duration-200 group-hover:translate-x-1"
+                  src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f52794478357_wave_tri_01.svg"
+                  alt=""
+                  aria-hidden="true"
+                  className="w-30 md:w-50 absolute bottom-0 left-0 z-0 pointer-events-none transition-transform duration-300 group-hover:-translate-y-1"
                 />
               </div>
-            </div>
-          </Link>
-        </div>
-        </div>
+
+              <div className="pt-11 pr-11 pb-12 pl-9 flex flex-col flex-1">
+                <h5 className="text-[27px] font-semibold text-gray-900 mb-6">
+                  Civil Engineering Design
+                </h5>
+                <p className="text-lg text-gray-400 flex-1">
+                  Innovative design solutions for complex infrastructure projects, leveraging advanced technology and expertise.
+                </p>
+              </div>
+
+              <div className="flex justify-end">
+                <div className="bg-[#ffd659] py-5 px-7 rounded-tl-2xl transition-all">
+                  <img
+                    src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
+                    alt="Go"
+                    className="w-5 transform transition-transform duration-200 group-hover:translate-x-1"
+                  />
+                </div>
+              </div>
+            </Link>
+
+            {/* CARD 3 - Building & Infrastructure Development */}
+            <Link
+              href="/infrastructure-development"
+              className="group bg-white overflow-hidden shadow-md hover:shadow-lg transition-transform duration-300 transform hover:-translate-y-2 flex flex-col min-h-72"
+            >
+              <div className="relative h-70 w-full overflow-hidden">
+                <Image
+                  src={img10}
+                  alt="Infrastructure Development"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <img
+                  src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f52794478357_wave_tri_01.svg"
+                  alt=""
+                  aria-hidden="true"
+                  className="w-30 md:w-50 absolute bottom-0 left-0 z-0 pointer-events-none transition-transform duration-300 group-hover:-translate-y-1"
+                />
+              </div>
+
+              <div className="pt-11 pr-11 pb-12 pl-9 flex flex-col flex-1">
+                <h5 className="text-[27px] font-semibold text-gray-900 mb-6">
+                  Building & Infrastructure Development
+                </h5>
+                <p className="text-lg text-gray-400 flex-1">
+                  Turnkey construction services for commercial, industrial, and residential projects.
+                </p>
+              </div>
+
+              <div className="flex justify-end">
+                <div className="bg-[#ffd659] py-5 px-7 rounded-tl-2xl transition-all">
+                  <img
+                    src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
+                    alt="Go"
+                    className="w-5 transform transition-transform duration-200 group-hover:translate-x-1"
+                  />
+                </div>
+              </div>
+            </Link>
+
+            {/* CARD 4 - Project Consultancy */}
+            <Link
+              href="/project-consultancy"
+              className="group bg-white overflow-hidden shadow-md hover:shadow-lg transition-transform duration-300 transform hover:-translate-y-2 flex flex-col min-h-72"
+            >
+              <div className="relative h-70 w-full overflow-hidden">
+                <Image
+                  src={img19}
+                  alt="Project Consultancy"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <img
+                  src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f52794478357_wave_tri_01.svg"
+                  alt=""
+                  aria-hidden="true"
+                  className="w-30 md:w-50 absolute bottom-0 left-0 z-0 pointer-events-none transition-transform duration-300 group-hover:-translate-y-1"
+                />
+              </div>
+
+              <div className="pt-11 pr-11 pb-12 pl-9 flex flex-col flex-1">
+                <h5 className="text-[27px] font-semibold text-gray-900 mb-6">
+                  Project Consultancy
+                </h5>
+                <p className="text-lg text-gray-400 flex-1">
+                  Expert advice on project feasibility, planning, and risk management.
+                </p>
+              </div>
+
+              <div className="flex justify-end">
+                <div className="bg-[#ffd659] py-5 px-7 rounded-tl-2xl transition-all">
+                  <img
+                    src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
+                    alt="Go"
+                    className="w-5 transform transition-transform duration-200 group-hover:translate-x-1"
+                  />
+                </div>
+              </div>
+            </Link>
+
+            {/* CARD 5 - Real Estate Development */}
+            <Link
+              href="/real-estate-development"
+              className="group bg-white overflow-hidden shadow-md hover:shadow-lg transition-transform duration-300 transform hover:-translate-y-2 flex flex-col min-h-72"
+            >
+              <div className="relative h-70 w-full overflow-hidden">
+                <Image
+                  src={img18}
+                  alt="Real Estate Development"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <img
+                  src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f52794478357_wave_tri_01.svg"
+                  alt=""
+                  aria-hidden="true"
+                  className="w-30 md:w-50 absolute bottom-0 left-0 z-0 pointer-events-none transition-transform duration-300 group-hover:-translate-y-1"
+                />
+              </div>
+
+              <div className="pt-11 pr-11 pb-12 pl-9 flex flex-col flex-1">
+                <h5 className="text-[27px] font-semibold text-gray-900 mb-6">
+                  Real Estate Development
+                </h5>
+                <p className="text-lg text-gray-400 flex-1">
+                  Identification, acquisition, and development of strategic real estate opportunities.
+                </p>
+              </div>
+
+              <div className="flex justify-end">
+                <div className="bg-[#ffd659] py-5 px-7 rounded-tl-2xl transition-all">
+                  <img
+                    src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
+                    alt="Go"
+                    className="w-5 transform transition-transform duration-200 group-hover:translate-x-1"
+                  />
+                </div>
+              </div>
+            </Link>
+
+          </div>
+      </div>
 
         {/* FEATURES */}
         <div className="max-w-7xl mx-auto md:px-6 mb-20 md:mb-50">
@@ -130,56 +246,64 @@ const SectionContent = () => {
             <h3 className="text-4xl md:text-6xl font-semibold text-white mt-2">
               Core Features
             </h3>
-            <p className="mt-4 text-white/60">Reliable freight forwarding, seamless customs clearance, and tailored export support.</p>
+            <p className="mt-4 text-white/60">Trusted construction expertise, efficient project management, and customized engineering solutions.</p>
           </div>
 
           <div className="grid sm:grid-cols-2 gap-8">
             {/* Feature Cards */}
             {[
               {
-                title: "Global Freight Solutions",
-                desc: "Integrated air, sea, and land freight services designed to deliver your cargo on time, anywhere in the world",
-                icon: "https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6ddc685a85793e1a896d6a_box%20(3).svg",
+                title: "Building Construction",
+                desc: "Expert residential, commercial, and industrial building solutions delivered with precision, quality, and durability.",
+                icon: Building,
               },
               {
-                title: "Customs Clearance Expertise",
-                desc: "We take up the management of customs clearance processes, ensuring compliance and efficiency",
-                icon: "https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6ddc772847ddf12d82175a_flammable%20(1).svg",
+                title: "Civil Engineering Works",
+                desc: "From roads to drainage and structural foundations, we execute civil projects that meet global engineering standards.",
+                icon: Construction,
               },
               {
-                title: "Timely & Reliable Delivery",
-                desc: "We prioritize speed and efficiency, ensuring your goods reach their destination safely and on schedule",
-                icon: "https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6ddc9c90d82bed8f50f963_do-not-tilt%20(1).svg",
+                title: "Timely & Efficient Project Delivery",
+                desc: "We ensure every project is completed on schedule without compromising safety or quality.",
+                icon: Timer,
               },
               {
-                title: "Tailored Logistics Services",
-                desc: "We provide customized logistics solutions to meet your specific needs.",
-                icon: "https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6ddcaf3b15463814d2cfe8_recycle%20(1).svg",
+                title: "Customized Construction Solutions",
+                desc: "Tailored engineering and construction services designed to meet the unique needs of each project.",
+                icon: DraftingCompass,
               },
               {
-                title: "End-to-End Support",
-                desc: "From pickup to delivery, we manage every stage of your shipment with complete visibility.",
-                icon: "https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6ddcc0beb762a49b5d1e5e_delivery-truck%20(1).svg",
+                title: "End-to-End Project Management",
+                desc: "From planning to execution and final handover, we manage every stage of your construction project with full transparency.",
+                icon: ClipboardList,
               },
               {
-                title: "Expertise",
-                desc: "Years of expertise in freight forwarding and clearance backed by a dedicated professional team.",
-                icon: "https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6ddccca48510fc95329083_logistics%20(1).svg",
+                title: "Industry Expertise",
+                desc: "Years of experience delivering reliable construction and engineering services backed by a skilled professional team.",
+                icon: HardHat,
               },
-            ].map((feature, i) => (
-              <div
-                key={i}
-                className="max-sm:bg-white/5 rounded-2xl max-sm:p-6 py-8 flex flex-col transition"
-              >
-                <div className="flex items-center gap-3 mb-3">
-                  <img src={feature.icon} alt="" className="w-8" />
-                  <h6 className="text-lg md:text-xl font-semibold text-white">
-                    {feature.title}
-                  </h6>
+            ].map((feature, i) => {
+              const Icon = feature.icon;
+
+              return (
+                <div
+                  key={i}
+                  className="max-sm:bg-white/5 rounded-2xl max-sm:p-6 py-8 flex flex-col transition"
+                >
+                  <div className="flex items-center gap-3 mb-3">
+                    <Icon className="w-8 h-8 text-[#ffd659]" />
+
+                    <h6 className="text-lg md:text-xl font-semibold text-white">
+                      {feature.title}
+                    </h6>
+                  </div>
+
+                  <p className="text-sm md:text-base text-white/70 max-w-lg">
+                    {feature.desc}
+                  </p>
                 </div>
-                <p className="text-sm md:text-base text-white/70 max-w-lg">{feature.desc}</p>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>

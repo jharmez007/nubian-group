@@ -4,10 +4,10 @@ const StandardHeader = () => {
   return (
     <section
       className="bg-fixed relative min-h-[70vh] flex items-start pt-30 pb-20 md:pb-40 px-[3%] text-white bg-cover bg-top"
-      style={{ backgroundImage: "url('/about-bg.jpeg')" }}
+      style={{ backgroundImage: "url('/about-bg.jpg')" }}
     >
       {/* Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-[rgba(10,27,43,.47)] via-[rgba(10,27,43,.88)] to-[#0a1b2b]" />
+      <div className="absolute inset-0 bg-gradient-to-b from-[rgba(10,27,43,.47)] via-[rgba(10,27,43,.80)] to-[#0a1b2b]" />
 
       <div className="relative z-10 w-full max-w-7xl mx-auto text-center md:text-left px-6">
         <div className="max-w-2xl">
@@ -18,14 +18,16 @@ const StandardHeader = () => {
 
           {/* Heading */}
           <h1 className="max-sm:text-2xl text-3xl md:text-6xl font-bold mb-4 fade-slide delay-200">
-            Decades of Trusted Freight Forwarding & Customs Expertise
+             Decades of Trusted Construction & Engineering Excellence
           </h1>
 
           {/* Paragraph */}
           <p className="max-sm:text-sm text-lg text-gray-400 mb-14 md:max-w-xl fade-slide delay-400">
-             With years of proven experience, we specialize in international freight forwarding, customs clearance, and export support. 
-             Our team ensures smooth, efficient cargo movement across air, sea, and land, helping businesses expand confidently into global markets. 
-             We pride ourselves on delivering reliable logistics solutions tailored to each client’s unique needs.
+              With years of proven experience, we specialize in delivering high-quality construction, 
+              civil engineering, and project development services. Our team ensures seamless execution 
+              from planning to completion, helping clients bring their visions to life through safe, 
+              durable, and innovative building solutions. We take pride in delivering reliable, 
+              client-focused results tailored to the unique demands of every project.
           </p>
 
           {/* Button */}
@@ -34,7 +36,7 @@ const StandardHeader = () => {
               href="/contact"
               className="bg-transparent border hover:bg-white text-white hover:text-black px-8 py-4 font-mono rounded-full font-medium transition"
             >
-              Get a Quote
+               Start Your Project
             </Link>
           </div>
         </div>

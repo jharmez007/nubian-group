@@ -23,7 +23,7 @@ const Footer = () => {
           <div className="flex flex-col items-start gap-4 md:w-[360px]">
             <Image
               src={logo}
-              alt="Wah Global Logistics"
+              alt="Nubian Development Limited Logo"
               width={100}   
               height={100}  
               priority
@@ -33,28 +33,28 @@ const Footer = () => {
               href="#"
               className="flex items-start gap-3 hover:text-black transition-colors"
             >
-              <MapPin className="h-5 w-10 text-[#243444] mt-[2px]" />
+              <MapPin className="h-5 w-5 text-[#243444] mt-[2px]" />
               <p className="text-[14px] leading-5">
-                Block N, NPA Complex Building Tincan Island Apapa Lagos, Lagos State, Nigeria
+                11 Awolowo Road, Ikoyi, Lagos State, Nigeria
               </p>
             </Link>
 
             <Link
-              href="mailto:metconnectsonsnigltd@gmail.com"
+              href="mailto:info@nubiandev.com"
               className="flex items-start gap-3 hover:text-black transition-colors"
             >
               <Mail className="h-5 w-5 text-[#243444] mt-[2px]" />
               <p className="text-[14px] leading-5">
-                metconnectsonsnigltd@gmail.com
+                info@nubiandev.com
               </p>
             </Link>
 
             <Link
-              href="tel:+2347039216348"
+              href="tel:+2348177051827"
               className="flex items-start gap-3 hover:text-black transition-colors"
             >
               <Phone className="h-5 w-5 text-[#243444] mt-[2px]" />
-              <p className="text-[14px] leading-5">+234 703 921 6348</p>
+              <p className="text-[14px] leading-5">+234 817 705 1827</p>
             </Link>
           </div>
 
@@ -87,16 +87,34 @@ const Footer = () => {
                 Services
               </div>
               <Link
-                href="/freight-forwarding"
+                href="/construction-project-management"
                 className="text-[14px] leading-6 hover:text-black"
               >
-                Freight Forwarding
+                Construction Project Management
               </Link>
               <Link
-                href="/custom-clearance"
+                href="/civil-engineering-design"
                 className="text-[14px] leading-6 hover:text-black"
               >
-                Customs Clearance
+                Civil Engineering Design
+              </Link>
+              <Link
+                href="/infrastructure-development"
+                className="text-[14px] leading-6 hover:text-black"
+              >
+                Building & Infrastructure Development 
+              </Link>
+              <Link
+                href="/project-consultancy"
+                className="text-[14px] leading-6 hover:text-black"
+              >
+                Project Consultancy
+              </Link>
+              <Link
+                href="/real-estate-development"
+                className="text-[14px] leading-6 hover:text-black"
+              >
+                Real Estate Development
               </Link>
             </div>
           </div>
@@ -105,7 +123,7 @@ const Footer = () => {
         {/* Bottom Section */}
         <div className="flex flex-col md:flex-row justify-between items-center border-t border-gray-200 mt-10 pt-6 gap-6">
           <div className="text-[12px] text-[#b6bcc1] text-center md:text-left">
-            {`Copyright @ ${new Date().getFullYear()} Met Connect and Sons Nigeria Limited.`}
+            {`Copyright @ ${new Date().getFullYear()} Nubian Development Limited.`}
           </div>
           <div className="flex gap-4">
             <Link

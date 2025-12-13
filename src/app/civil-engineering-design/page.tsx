@@ -1,6 +1,6 @@
 import { StandardHeader02, SectionContent03, SectionBreadCrumb,  OfficesCTA, ScrollToTop  } from "../../../components";
 
-export default function FreightForwardingPage() {
+export default function CivilEngineeringPage() {
   return (
     <div>
       <StandardHeader02 />

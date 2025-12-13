@@ -31,7 +31,7 @@ const ContactSection = () => {
                 get back to you as soon as possible.
               </p>
               <a
-                href="mailto:info@wahgloballogistics.com?subject=Hello."
+                href="mailto:info@nubiandev.com?subject=Hello."
                 className="inline-block mt-6 bg-[var(--common-green)] text-[#001632] rounded-full px-9 py-4 text-lg font-medium"
               >
                 Chat with us
@@ -49,28 +49,19 @@ const ContactSection = () => {
               <p className="max-w-[490px] text-[rgba(255,255,255,.52)]">
                 Email:{" "}
                 <a
-                  href="mailto:metconnectsonsnigltd@gmail.com"
+                  href="mailto:info@nubiandev.com"
                   className="text-[var(--common-green)]"
                 >
-                  metconnectsonsnigltd@gmail.com
+                  info@nubiandev.com
                 </a>
                 <br />
                 Phone:{" "}
                 <a
-                  href="tel:+2347039216348"
+                  href="tel:+2348177051827"
                   className="text-[var(--common-green)]"
                 >
-                  234-703-921-6348
+                  234-817-705-1827
                 </a>
-                <br />
-                LinkedIn:{" "}
-                <Link
-                  href="https://www.linkedin.com/in/gurcharan-singh-guru-53888913/"
-                  target="_blank"
-                  className="text-[var(--common-green)] no-underline"
-                >
-                  @sani-usman-abba
-                </Link>
               </p>
             </div>
           </div>

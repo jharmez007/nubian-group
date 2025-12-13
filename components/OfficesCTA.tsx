@@ -58,18 +58,18 @@ const OfficesCTA = () => {
     : [...states.slice(index), ...states.slice(0, 4 - (states.length - index))];
 
   return (
-    <div className="bg-[var(--common-green)] flex justify-center items-center min-h-[600px] px-[3%] py-[100px] relative">
+    <div className="bg-[#ff5757] flex justify-center items-center min-h-[600px] px-[3%] py-[100px] relative">
       {/* Container */}
       <div className="relative z-10 w-full max-w-[1240px] mx-auto my-auto">
-        <h3 className="text-white text-left max-w-[720px] mb-4 text-[50px] md:text-[60px] font-bold leading-[1.1] block">
-          Delivery Across Nigeria.
+        <h3 className="text-white text-left max-w-[1020px] mb-4 text-[35px] md:text-[60px] font-bold leading-[1.1] block">
+          Development Across Nigeria.
         </h3>
 
         {/* Location chain */}
         <div className="flex flex-wrap items-center text-xs">
           {currentStates.map((state, i) => (
             <div key={state.code} className="flex items-center">
-              <h3 className="text-white text-left text-[50px] md:text-[60px] font-bold leading-[1.1] m-0">
+              <h3 className="text-white text-left text-[45px] md:text-[60px] font-bold leading-[1.1] m-0">
                 {state.code}
               </h3>
               {i < currentStates.length - 1 && (

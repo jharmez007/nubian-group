@@ -3,7 +3,13 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Package, Recycle } from "lucide-react"; 
+import {
+  Building,
+  Construction,
+  DraftingCompass,
+  ClipboardList,
+  HardHat,
+} from "lucide-react";
 import { usePathname } from "next/navigation";
 import logo from "../public/logo.png";
 
@@ -19,12 +25,12 @@ const Navbar = () => {
   }, [pathname]);
 
   return (
-    <header className={`absolute w-full z-50 border-b border-b-white/10
+    <header className={`absolute w-full z-50 border-b border-b-white/10 bg
         ${pathname !== "/" && loaded ? "navbar-animate" : ""}
       `}>
       <div className="max-w-7xl mx-auto flex items-center justify-between px-6 py-2">
         {/* Logo */}
-        <Link href="/" className="flex items-center">
+        <Link href="/" className="flex items-center ">
           <Image src={logo} alt="Logo" className="h-15 md:h-20 w-auto" />
         </Link>
 
@@ -36,8 +42,8 @@ const Navbar = () => {
               href="/"
               className={`text-sm tracking-wide uppercase font-extralight font-mono transition duration-150 ease-in-out ${
                 pathname === "/"
-                  ? "text-[#00d38c]"
-                  : "text-white hover:text-[#00d38c]"
+                  ? "text-[#ffd659]"
+                  : "text-white hover:text-[#ffd659]"
               }`}
             >
               Home
@@ -46,8 +52,8 @@ const Navbar = () => {
               href="/about"
               className={`text-sm tracking-wide uppercase font-extralight font-mono transition duration-150 ease-in-out ${
                 pathname === "/about"
-                  ? "text-[#00d38c]"
-                  : "text-white hover:text-[#00d38c]"
+                  ? "text-[#ffd659]"
+                  : "text-white hover:text-[#ffd659]"
               }`}
             >
               About
@@ -56,7 +62,7 @@ const Navbar = () => {
             {/* Dropdown */}
             <div className="group relative hover:visible">
               <div className="flex items-center py-6">
-                <button className="text-sm cursor-pointer text-white font-extralight tracking-wide hover:text-[#00d38c] uppercase font-mono transition duration-150 ease-in-out">
+                <button className="text-sm cursor-pointer text-white font-extralight tracking-wide hover:text-[#ffd659] uppercase font-mono transition duration-150 ease-in-out">
                   What We Do
                 </button>
                 <svg
@@ -85,13 +91,13 @@ const Navbar = () => {
               >
                 {/* Item 1 */}
                 <Link
-                  href="/freight-forwarding"
+                  href="/construction-project-management"
                   className="flex items-start space-x-3 p-3 hover:bg-gray-100 transition"
                 >
-                  <Package className="h-6 w-6 text-[#00d38c] flex-shrink-0" />
+                  <ClipboardList className="h-6 w-6 text-[#ffd659] flex-shrink-0" />
                   <div>
                     <h4 className="text-gray-900 font-medium">
-                      Freight Forwarding
+                      Construction Project Management
                     </h4>
                     <p className="text-sm text-gray-500">Learn More</p>
                   </div>
@@ -99,12 +105,48 @@ const Navbar = () => {
 
                 {/* Item 2 */}
                 <Link
-                  href="/custom-clearance"
+                  href="/civil-engineering-design"
                   className="flex items-start space-x-3 p-3 hover:bg-gray-100 transition"
                 >
-                  <Recycle className="h-6 w-6 text-[#00d38c] flex-shrink-0" />
+                  <DraftingCompass className="h-6 w-6 text-[#ffd659] flex-shrink-0" />
                   <div>
-                    <h4 className="text-gray-900 font-medium">Customs Clearance</h4>
+                    <h4 className="text-gray-900 font-medium">Civil Engineering Design</h4>
+                    <p className="text-sm text-gray-500">Learn More</p>
+                  </div>
+                </Link>
+
+                {/* Item 3 */}
+                <Link
+                  href="/infrastructure-development"
+                  className="flex items-start space-x-3 p-3 hover:bg-gray-100 transition"
+                >
+                  <Construction className="h-6 w-6 text-[#ffd659] flex-shrink-0" />
+                  <div>
+                    <h4 className="text-gray-900 font-medium">Building & Infrastructure Development </h4>
+                    <p className="text-sm text-gray-500">Learn More</p>
+                  </div>
+                </Link>
+
+                {/* Item 4 */}
+                <Link
+                  href="/project-consultancy"
+                  className="flex items-start space-x-3 p-3 hover:bg-gray-100 transition"
+                >
+                  <HardHat className="h-6 w-6 text-[#ffd659] flex-shrink-0" />
+                  <div>
+                    <h4 className="text-gray-900 font-medium">Project Consultancy</h4>
+                    <p className="text-sm text-gray-500">Learn More</p>
+                  </div>
+                </Link>
+
+                {/* Item 5 */}
+                <Link
+                  href="/real-estate-development"
+                  className="flex items-start space-x-3 p-3 hover:bg-gray-100 transition"
+                >
+                  <Building className="h-6 w-6 text-[#ffd659] flex-shrink-0" />
+                  <div>
+                    <h4 className="text-gray-900 font-medium">Real Estate Development</h4>
                     <p className="text-sm text-gray-500">Learn More</p>
                   </div>
                 </Link>
@@ -143,7 +185,7 @@ const Navbar = () => {
           {/* Contact Button */}
           <Link
             href="/contact"
-            className="max-sm:hidden bg-[#00d38c] hover:bg-[#00b36b] text-sm font-mono text-[#001632] md:ml-8 px-8 py-4 rounded-full transition duration-300 ease-in-out"
+            className="max-sm:hidden bg-[#ffd659] hover:bg-[#e9b518] text-sm font-mono text-[#001632] md:ml-8 px-8 py-4 rounded-full transition duration-300 ease-in-out"
           >
             Contact Us
           </Link>
@@ -165,7 +207,7 @@ const Navbar = () => {
   <Link
     href="/"
     className={`block px-3 py-2 font-medium ${
-      pathname === "/" ? "text-green-500 hover:bg-gray-100" : "text-gray-700 hover:bg-gray-100"
+      pathname === "/" ? "text-[#ffd659] hover:bg-gray-100" : "text-gray-700 hover:bg-gray-100"
     }`}
     onClick={() => setIsOpen(false)}
   >
@@ -175,7 +217,7 @@ const Navbar = () => {
   <Link
     href="/about"
     className={`block px-3 py-2 font-medium ${
-      pathname === "/about" ? "text-green-500 hover:bg-gray-100" : "text-gray-700 hover:bg-gray-100"
+      pathname === "/about" ? "text-[#ffd659] hover:bg-gray-100" : "text-gray-700 hover:bg-gray-100"
     }`}
     onClick={() => setIsOpen(false)}
   >
@@ -183,33 +225,69 @@ const Navbar = () => {
   </Link>
 
   <Link
-    href="/freight-forwarding"
+    href="/construction-project-management"
     className={`block px-3 py-2 font-medium ${
-      pathname === "/freight-forwarding"
-        ? "text-green-500 hover:bg-gray-100"
+      pathname === "/construction-project-management"
+        ? "text-[#ffd659] hover:bg-gray-100"
         : "text-gray-700 hover:bg-gray-100"
     }`}
     onClick={() => setIsOpen(false)}
   >
-    Freight Forwarding
+    Construction Project Management
   </Link>
 
   <Link
-    href="/custom-clearance"
+    href="/civil-engineering-design"
     className={`block px-3 py-2 font-medium ${
-      pathname === "/custom-clearance"
-        ? "text-green-500 hover:bg-gray-100"
+      pathname === "/civil-engineering-design"
+        ? "text-[#ffd659] hover:bg-gray-100"
         : "text-gray-700 hover:bg-gray-100"
     }`}
     onClick={() => setIsOpen(false)}
   >
-    Customs Clearance
+    Civil Engineering Design
+  </Link>
+
+  <Link
+    href="/infrastructure-development"
+    className={`block px-3 py-2 font-medium ${
+      pathname === "/infrastructure-development"
+        ? "text-[#ffd659] hover:bg-gray-100"
+        : "text-gray-700 hover:bg-gray-100"
+    }`}
+    onClick={() => setIsOpen(false)}
+  >
+    Building & Infrastructure Development 
+  </Link>
+
+  <Link
+    href="/project-consultancy"
+    className={`block px-3 py-2 font-medium ${
+      pathname === "/project-consultancy"
+        ? "text-[#ffd659] hover:bg-gray-100"
+        : "text-gray-700 hover:bg-gray-100"
+    }`}
+    onClick={() => setIsOpen(false)}
+  >
+    Project Consultancy
+  </Link>
+
+  <Link
+    href="/real-estate-development"
+    className={`block px-3 py-2 font-medium ${
+      pathname === "/real-estate-development"
+        ? "text-[#ffd659] hover:bg-gray-100"
+        : "text-gray-700 hover:bg-gray-100"
+    }`}
+    onClick={() => setIsOpen(false)}
+  >
+    Real Estate Development
   </Link>
 
   <Link
     href="/contact"
     className={`block px-3 py-2 font-medium ${
-      pathname === "/contact" ? "text-green-500 hover:bg-gray-100" : "text-gray-700 hover:bg-gray-100"
+      pathname === "/contact" ? "text-[#ffd659] hover:bg-gray-100" : "text-gray-700 hover:bg-gray-100"
     }`}
     onClick={() => setIsOpen(false)}
   >

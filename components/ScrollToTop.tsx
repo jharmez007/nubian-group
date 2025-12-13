@@ -26,7 +26,7 @@ const ScrollToTop = () => {
     visible && (
       <button
         onClick={scrollToTop}
-        className="fixed bottom-6 right-6 z-50 p-3 rounded-full bg-[#00d38c] text-white shadow-lg hover:bg-[#00b36b] transition-all"
+        className="fixed bottom-6 right-6 z-50 p-3 rounded-full bg-[#ff5757] text-white shadow-lg hover:bg-[#ee2e2e] transition-all"
       >
         <ChevronUp className="h-5 w-5" />
       </button>

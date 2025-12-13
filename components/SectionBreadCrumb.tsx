@@ -36,12 +36,12 @@ const SectionBreadCrumb = () => {
 
           {/* Current Page Link */}
           <Link
-            href="/freight-forwarding"
+            href="/civil-engineering-design"
             aria-current="page"
             className="opacity-100 text-[16px] text-[var(--midnight-blue-2)] no-underline"
           >
             <strong>
-              Reliable Freight Forwarding Solutions
+              Smart & Sustainable Civil Engineering Solutions
             </strong>
             <br />
           </Link>
