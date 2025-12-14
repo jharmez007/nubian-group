@@ -50,7 +50,7 @@ const SectionContent = () => {
                   alt="Project Management"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <img
+                <Image
                   src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f52794478357_wave_tri_01.svg"
                   alt=""
                   aria-hidden="true"
@@ -69,7 +69,7 @@ const SectionContent = () => {
 
               <div className="flex justify-end">
                 <div className="bg-[#ffd659] py-5 px-7 rounded-tl-2xl transition-all">
-                  <img
+                  <Image
                     src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
                     alt="Go"
                     className="w-5 transform transition-transform duration-200 group-hover:translate-x-1"
@@ -89,7 +89,7 @@ const SectionContent = () => {
                   alt="Civil Engineering Design"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <img
+                <Image
                   src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f52794478357_wave_tri_01.svg"
                   alt=""
                   aria-hidden="true"
@@ -108,7 +108,7 @@ const SectionContent = () => {
 
               <div className="flex justify-end">
                 <div className="bg-[#ffd659] py-5 px-7 rounded-tl-2xl transition-all">
-                  <img
+                  <Image
                     src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
                     alt="Go"
                     className="w-5 transform transition-transform duration-200 group-hover:translate-x-1"
@@ -128,7 +128,7 @@ const SectionContent = () => {
                   alt="Infrastructure Development"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <img
+                <Image
                   src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f52794478357_wave_tri_01.svg"
                   alt=""
                   aria-hidden="true"
@@ -147,7 +147,7 @@ const SectionContent = () => {
 
               <div className="flex justify-end">
                 <div className="bg-[#ffd659] py-5 px-7 rounded-tl-2xl transition-all">
-                  <img
+                  <Image
                     src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
                     alt="Go"
                     className="w-5 transform transition-transform duration-200 group-hover:translate-x-1"
@@ -167,7 +167,7 @@ const SectionContent = () => {
                   alt="Project Consultancy"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <img
+                <Image
                   src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f52794478357_wave_tri_01.svg"
                   alt=""
                   aria-hidden="true"
@@ -186,7 +186,7 @@ const SectionContent = () => {
 
               <div className="flex justify-end">
                 <div className="bg-[#ffd659] py-5 px-7 rounded-tl-2xl transition-all">
-                  <img
+                  <Image
                     src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
                     alt="Go"
                     className="w-5 transform transition-transform duration-200 group-hover:translate-x-1"
@@ -206,7 +206,7 @@ const SectionContent = () => {
                   alt="Real Estate Development"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
-                <img
+                <Image
                   src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f52794478357_wave_tri_01.svg"
                   alt=""
                   aria-hidden="true"
@@ -225,7 +225,7 @@ const SectionContent = () => {
 
               <div className="flex justify-end">
                 <div className="bg-[#ffd659] py-5 px-7 rounded-tl-2xl transition-all">
-                  <img
+                  <Image
                     src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
                     alt="Go"
                     className="w-5 transform transition-transform duration-200 group-hover:translate-x-1"

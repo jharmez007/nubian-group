@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const SectionCTA = () => {
   const LINES = 6; 
@@ -44,7 +45,7 @@ const SectionCTA = () => {
         </div>
 
         {/* Decorative curved lines (bottom-left) */}
-        <img
+        <Image
           src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f5dfe7478354_Mask%20Group%201.svg"
           alt="Decorative Shape"
           className="absolute bottom-0 left-0 w-80 z-20 select-none pointer-events-none"

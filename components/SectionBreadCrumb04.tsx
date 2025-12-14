@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 const SectionBreadCrumb04 = () => {
   return (
@@ -14,7 +15,7 @@ const SectionBreadCrumb04 = () => {
             Home
           </Link>
 
-          <img
+          <Image
             src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
             alt=""
             className="opacity-50 w-[15px] mx-[15px]"
@@ -28,7 +29,7 @@ const SectionBreadCrumb04 = () => {
             Services
           </Link>
 
-          <img
+          <Image
             src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
             alt=""
             className="opacity-50 w-[15px] mx-[15px]"

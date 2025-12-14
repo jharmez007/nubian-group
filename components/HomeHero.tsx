@@ -12,7 +12,7 @@ export default function HomeHero() {
       <div className="relative z-10 w-full max-w-7xl mx-auto text-center md:text-left px-6">
         <div className="max-w-2xl">
           <p className="text-[12px] md:text-[14px] font-medium tracking-[3px] uppercase text-[#ffd659] mb-4 max-sm:text-sm">
-            Shaping Tomorrow's Landscapes
+            Shaping Tomorrow&apos;s Landscapes
           </p>
           <h1 className="max-sm:text-2xl text-3xl md:text-4xl font-bold mb-4">
              Your Trusted Partner in Construction & Engineering

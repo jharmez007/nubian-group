@@ -21,7 +21,7 @@ const SectionContent02 = () => {
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 600px"
               priority
             />
-            <img
+            <Image
               src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f5dfe7478354_Mask%20Group%201.svg"
               alt="Pattern"
               className="max-w-[200px] md:max-w-[280px] absolute bottom-[4%] left-[6%]"
@@ -53,7 +53,7 @@ const SectionContent02 = () => {
                   </h6>
                   <p className="text-white/60 text-sm md:text-base md:max-w-[180px]">
                     Founded with a vision to be a leading and respected construction and engineering company in Nigeria, synonymous with excellence, innovation, 
-                    and customer satisfaction, while contributing to the country's socio-economic growth and development.
+                    and customer satisfaction, while contributing to the country&apos;s socio-economic growth and development.
                   </p>
                 </div>
                 <div className="w-full md:w-1/2 md:pr-[25px]">
@@ -84,7 +84,7 @@ const SectionContent02 = () => {
               className="w-full h-auto object-cover"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 600px"
             />
-            <img
+            <Image
               src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f5cb0147835c_wave_tri_06.svg"
               alt="Pattern"
               className="w-24 md:w-50 absolute left-8 bottom-8"

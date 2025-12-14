@@ -19,7 +19,7 @@ const SectionContent06 = () => {
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 600px"
               priority
             />
-            <img
+            <Image
               src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f5dfe7478354_Mask%20Group%201.svg"
               alt="Pattern"
               className="max-w-[200px] md:max-w-[280px] absolute bottom-[4%] left-[6%]"
@@ -72,7 +72,7 @@ const SectionContent06 = () => {
               className="w-full h-auto object-cover"
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 600px"
             />
-            <img
+            <Image
               src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f53e86478356_wave_tri_02.svg"
               alt="Pattern"
               className="w-24 md:w-80 absolute right-8 bottom-8"

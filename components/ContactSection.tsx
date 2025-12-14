@@ -3,6 +3,8 @@
 import Image from "next/image";
 import Link from "next/link";
 
+import office from "../public/office.jpeg";
+
 const ContactSection = () => {
   return (
     <section className="relative bg-[var(--background)] flex justify-center items-start px-[5%] pt-10 pb-36">
@@ -10,8 +12,8 @@ const ContactSection = () => {
         <div className="mt-20 flex flex-col md:flex-row">
           {/* Left: Map / Image */}
           <div className="relative flex justify-center items-center w-full md:w-1/2 min-h-[350px] pr-0 md:pr-14">
-            <img
-              src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/610aae68f3ced9e4f513c5be_office.jpeg"
+            <Image
+              src={office}
               alt="Office"
               width={1000}
               height={600}
@@ -30,12 +32,12 @@ const ContactSection = () => {
                 Please feel free to reach out to us via email below and we will
                 get back to you as soon as possible.
               </p>
-              <a
+              <Link
                 href="mailto:info@nubiandev.com?subject=Hello."
                 className="inline-block mt-6 bg-[var(--common-green)] text-[#001632] rounded-full px-9 py-4 text-lg font-medium"
               >
                 Chat with us
-              </a>
+              </Link>
             </div>
 
             {/* Divider */}
@@ -48,20 +50,20 @@ const ContactSection = () => {
               </p>
               <p className="max-w-[490px] text-[rgba(255,255,255,.52)]">
                 Email:{" "}
-                <a
+                <Link
                   href="mailto:info@nubiandev.com"
                   className="text-[var(--common-green)]"
                 >
                   info@nubiandev.com
-                </a>
+                </Link>
                 <br />
                 Phone:{" "}
-                <a
+                <Link
                   href="tel:+2348177051827"
                   className="text-[var(--common-green)]"
                 >
                   234-817-705-1827
-                </a>
+                </Link>
               </p>
             </div>
           </div>
@@ -69,7 +71,7 @@ const ContactSection = () => {
       </div>
 
       {/* Background Shape */}
-      <img
+      <Image
         src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f5dfe7478354_Mask%20Group%201.svg"
         alt="Shape Pattern"
         width={500}

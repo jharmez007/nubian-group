@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 
 const states = [
   { name: "Lagos", code: "LOS" },
@@ -73,7 +74,7 @@ const OfficesCTA = () => {
                 {state.code}
               </h3>
               {i < currentStates.length - 1 && (
-                <img
+                <Image
                   src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f50a5b47833d_arrow-r.svg"
                   alt=""
                   className="mx-[40px] md:mx-[60px]"
@@ -95,12 +96,12 @@ const OfficesCTA = () => {
       </div>
 
       {/* Images */}
-      <img
+      <Image
         src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f554af478358_wave_tri_03.svg"
         alt=""
         className="absolute top-0 right-0"
       />
-      <img
+      <Image
         src="https://cdn.prod.website-files.com/5f6db7c95739ae553edf73eb/5f6db7c954d0f52794478357_wave_tri_01.svg"
         alt=""
         className="absolute bottom-0 left-0"
