@@ -127,21 +127,21 @@ const Footer = () => {
           </div>
           <div className="flex gap-4">
             <Link
-              href="https://twitter.com/madebyflowcraft"
+              href="https://x.com/nubiandev"
               target="_blank"
               className="hover:text-black transition-colors"
             >
               <Twitter className="h-5 w-5 text-[#243444]" />
             </Link>
             <Link
-              href="https://www.instagram.com/madebyflowcraft/"
+              href="https://www.instagram.com/nubiandev/"
               target="_blank"
               className="hover:text-black transition-colors"
             >
               <Instagram className="h-5 w-5 text-[#243444]" />
             </Link>
             <Link
-              href="https://gumroad.com/flowcraft"
+              href="https://www.facebook.com/profile.php?id=61593640731105"
               target="_blank"
               className="hover:text-black transition-colors"
             >
