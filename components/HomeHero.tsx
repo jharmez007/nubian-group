@@ -18,7 +18,7 @@ export default function HomeHero() {
              Your Trusted Partner in Construction & Engineering
           </h1>
           <p className="max-sm:text-sm text-lg mb-14">
-            Nubian Development Limited is a multidisciplinary construction and engineering company specializing in the delivery of high-quality infrastructure and building projects. Our expertise spans Construction Project Management, Civil Engineering Design, Building and Infrastructure Development, Project Consultancy, and Real Estate Development.
+            Nubian Songhai Development Limited is a multidisciplinary construction and engineering company specializing in the delivery of high-quality infrastructure and building projects. Our expertise spans Construction Project Management, Civil Engineering Design, Building and Infrastructure Development, Project Consultancy, and Real Estate Development.
           </p>
           <Link
             href="/contact"

@@ -36,7 +36,7 @@ const SectionContent06 = () => {
                 Professional Project Consultancy for Construction & Engineering
               </h2>
               <p className="text-white/60 text-sm md:text-base md:max-w-[450px]">
-                At Nubian Development Limited, we provide structured
+                At Nubian Songhai Development Limited, we provide structured
                 project consultancy services that support successful delivery of
                 construction and engineering projects across Nigeria.
                 <br /><br />

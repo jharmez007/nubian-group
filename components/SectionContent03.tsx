@@ -36,7 +36,7 @@ const SectionContent03 = () => {
                 Engineering Designs Built for Nigeria’s Infrastructure
               </h2>
               <p className="text-white/60 text-sm md:text-base md:max-w-[450px]">
-                At Nubian Development Limited, we provide comprehensive civil
+                At Nubian Songhai Development Limited, we provide comprehensive civil
                 engineering design solutions tailored to Nigeria’s unique environmental,
                 regulatory, and infrastructural demands. From structural and civil layouts
                 to detailed engineering drawings, we deliver designs that prioritize safety,

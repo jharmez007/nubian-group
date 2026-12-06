@@ -36,7 +36,7 @@ const SectionContent04 = () => {
                  Construction Project Management, Delivered With Precision
               </h2>
               <p className="text-white/60 text-sm md:text-base md:max-w-[450px]">
-                At Nubian Development Limited, we provide structured and
+                At Nubian Songhai Development Limited, we provide structured and
                 professional construction project management services across
                 Nigeria.<br /><br />
                 From pre-construction planning and contractor coordination to

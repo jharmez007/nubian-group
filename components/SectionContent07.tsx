@@ -36,7 +36,7 @@ const SectionContent07 = () => {
                 End-to-End Real Estate Development
               </h2>
               <p className="text-white/60 text-sm md:text-base md:max-w-[450px]">
-                At Nubian Development Limited, we deliver structured,
+                At Nubian Songhai Development Limited, we deliver structured,
                 high-quality real estate developments that meet Nigeria’s evolving
                 residential and commercial needs.
                 <br />

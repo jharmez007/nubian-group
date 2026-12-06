@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Nubian Development Limited",
+  title: "Nubian Songhai Development Limited",
   description: "Real Estate Development Company in Nigeria",
 };
 

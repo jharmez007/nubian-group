@@ -38,7 +38,7 @@ const SectionContent02 = () => {
                 Building With Precision, Innovation & Unmatched Quality
               </h2>
               <p className="text-white/60 text-sm md:text-base md:max-w-[450px]">
-                At Nubian Development Limited, we are committed to delivering excellence in construction and engineering, 
+                At Nubian Songhai Development Limited, we are committed to delivering excellence in construction and engineering, 
                 exceeding client expectations through innovative solutions, quality workmanship,
                  and unwavering professionalism.
               </p>
@@ -101,7 +101,7 @@ const SectionContent02 = () => {
                 We are leaders in construction excellence
               </h2>
               <p className="text-white/60 text-sm md:text-base">
-                Nubian Development Limited began with a clear goal. <br />
+                Nubian Songhai Development Limited began with a clear goal. <br />
                 <br />
                 To raise the standard of construction and engineering by delivering work
                 built on integrity, innovation, and technical precision. From our early

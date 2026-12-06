@@ -23,7 +23,7 @@ const Footer = () => {
           <div className="flex flex-col items-start gap-4 md:w-[360px]">
             <Image
               src={logo}
-              alt="Nubian Development Limited Logo"
+              alt="Nubian Songhai Development Limited Logo"
               width={100}   
               height={100}  
               priority
@@ -123,7 +123,7 @@ const Footer = () => {
         {/* Bottom Section */}
         <div className="flex flex-col md:flex-row justify-between items-center border-t border-gray-200 mt-10 pt-6 gap-6">
           <div className="text-[12px] text-[#b6bcc1] text-center md:text-left">
-            {`Copyright @ ${new Date().getFullYear()} Nubian Development Limited.`}
+            {`Copyright @ ${new Date().getFullYear()} Nubian Songhai Development Limited.`}
           </div>
           <div className="flex gap-4">
             <Link

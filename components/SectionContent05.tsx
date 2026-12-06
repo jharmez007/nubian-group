@@ -36,7 +36,7 @@ const SectionContent05 = () => {
                 Delivering Quality Building & Infrastructure Solutions
               </h2>
               <p className="text-white/60 text-sm md:text-base md:max-w-[450px]">
-                At Nubian Development Limited, we provide professional
+                At Nubian Songhai Development Limited, we provide professional
                 building and infrastructure development services tailored to
                 Nigeria’s growing urban and industrial needs.
                 <br /><br />

@@ -20,7 +20,7 @@ const OurFounder = () => {
           <div className="w-full md:w-1/2">
             <p className="text-base leading-relaxed text-gray-600">
               With a decade of experience in Civil Engineering, Construction and Property Development, <strong>Mr. Enilevon Armstrong Coker</strong> founded
-              Nubian Development Limited with a clear vision: To be a leading and respected construction and engineering company in Nigeria, 
+              Nubian Songhai Development Limited with a clear vision: To be a leading and respected construction and engineering company in Nigeria, 
               synonymous with excellence, innovation, and customer satisfaction, while contributing to the country&apos;s socio-economic growth and development.
             </p>
           </div>
